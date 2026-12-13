@@ -1,6 +1,8 @@
 # AWS Security Monitor
 
-A full-stack cloud security operations (SOC) dashboard built with **Flask** and **React (Vite)**. It centralizes threat detections, posture findings, authentication audits, cloud logs, and alert notifications across **AWS GuardDuty**, **Security Hub**, **CloudTrail**, **CloudWatch Logs**, and **SNS**, with a zero-credential mock mode for local demos and development.
+A full-stack **Cloud Security Operations (SOC) platform** designed to centralize AWS threat intelligence, security posture monitoring, audit events, and operational alerting through a unified dashboard.
+
+Built with **React, Vite, Flask, and Boto3**, the platform integrates with AWS GuardDuty, Security Hub, CloudTrail, CloudWatch Logs, and SNS to provide threat visibility, security findings analysis, authentication auditing, log exploration, and alert escalation. It also supports a credential-free mock environment for local development, testing, and demonstrations.
 
 ---
 
